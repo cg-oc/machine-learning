@@ -1,16 +1,37 @@
 <div align="center">
-  <img src="figures/cabecalho_branco.jpg" alt="Cabeçalho" width="100%">
+  <img src="figures/cabecalho_transp.png" alt="Cabeçalho" width="100%">
 </div>
 
-# A regularização L1 e L2 aplicada à regressão linear
+# A regularização L1 e L2 aplicada à regressão linear para a predição do índice de refração de materiais vítreos óxidos
 
-Construindo didaticamente a lógica desde a regressão linear até os modelos de encolhimento ridge e lasso.
+Este repositório é o primeiro de dois projetos desenvolvidos para a disciplina de Aprendizado de Máquina, no segundo semestre do Bacharelado em Ciência e Tencologia na Ilum Escola de Ciência. 
 
-## 📖 Conteúdo
+Conforme o objetivo da entrega, buscou-se construir didaticamente a lógica e os conceitos necessários para os modelos regressivos de aprendizado de máquina com regularização Ridge e LASSO, partindo da regressão linear.
 
-Toda a leitura do material está disponível no Jupyter Notebook `regularization_L1_L2.ipynb` de maneira **autocontida**. Isto significa que um estudante que nunca ouviu falar do tema deve conseguir acompanhar e executar o conteúdo do início ao fim! Ademais, o diretório `data` armazena todos os arquivos de dados `.csv` e `.pkl` utilizados, assim como o diretório `figures` guarda todas as figuras apresentadas. Por fim, o arquivo de job `job_decomp.sh` serve para rodar o script informado no Notebook. 
+Como demonstração prática, foram aplicados estes modelos para a predição do índice de refração de vidros óxidos, os quais foram induzidos a partir de dados composicionais com 42 mil exemplos. 
 
-## 📑 Sumário
+Tanto os modelos de encolhimento, como a regressão linear, demonstraram grande precisão na predição, atingindo um RMSE de 0.056 (u.a), o equivalente a 30% do desvio padrão da variável alvo dos dados de teste (com validação cruzada). Contudo, os primeiros apresentaram maior robustez ao convergir ao platô de estabilidade do desempenho com um número muito menor de exemplos de treino quando comparados à regressão linear.  
+
+## 📖 Conteúdo 
+
+<ul>
+  <li> 📁 <b>Projeto</b>: contém os scripts, arquivos e dados utilizados no projeto.</li>
+    <ul>
+      <li> 📁 <b>figures</b>: contém as imagens de cabeçalho e de rodapé para o README e as demais utilizadas no notebook do projeto.</li>
+      <li> 📁 <b>hpc_files</b>: contém o script python (<code>.py</code>) e script shell (<code>.sh</code>) para a geração da curva de apredizado dos modelos em ambiente HPC.</li>
+      <li> 📁 <b>data</b>: armazena todos os arquivos de dados e de aprendizado dos modelos, ambos em <code>.csv</code>, além  do arquivo <code>.pkl</code> de dados contendo o índice de refração de materiais</li>
+      <li> 📁 <b>CEC</b>: contém figura <code>.png</code> do pôster elaborado para apresentação no CEC 2026, além de <code>.md</code> listando as referências.</li>      
+      <li> 📄 <b>regularization_L1_L2.ipynb</b>: notebook Jupyter principal contendo toda a metodologia, análise e discussão dos resultados do projeto.</li>
+      <li> 📄 <b>LICENSE</b>: licença de uso e distribuição do projeto.</li>
+      <li> 📄 <b>README.md</b>: documentação principal do projeto.</li>
+      <li> 🗒️ <b>requirements.txt</b>: arquivo contendo as bibliotecas e versões necessárias para executar o projeto.</li>
+    </ul>
+</ul>
+
+
+
+
+## 📑 Sumário do notebook `Regularization_L1_L2`
 
 1. 📈 Uma breve introdução à regressão linear 
 2. 📺 Pondo em prática: Verificando a relação entre vendas e diferentes meios de publicidade 📺
@@ -28,11 +49,11 @@ Toda a leitura do material está disponível no Jupyter Notebook `regularization
 
 Clone o repositório e instale as dependências:
 
-```bash
+``bash
 git clone https://github.com/cg-oc/machine-learning.git
 cd machine-learning
 pip install -r requirements.txt
-```
+``
 
 ## 🐍 Versão do Python e módulos
 
@@ -53,19 +74,28 @@ GNU General Public License v3.0
 Leia o arquivo `LICENSE` para mais detalhes.
 
 
-## Desenvolvedor do Projeto
+# Docente
 
-| [<img loading="lazy" src="figures/fotopessoal.jpg" width=145><br><sub>Carlos Gabriel de Oliveira Campos</sub>](https://github.com/cg-oc) |
-| :---: |
-Aluno do segundo semestre de Ciência e Tecnologia, na Ilum Escola de Ciência
+<table>
+  <td align="center">
+      <a href="https://github.com/drcassar">
+        <img src="https://avatars.githubusercontent.com/u/9871905?v=4" width="100px;" alt="Foto do docente Daniel Cassar no Github"/><br>
+        <b>Prof. Dr. Daniel R. Cassar</b>
+      </a>
+    </td>
+</table>
 
 
-## 🎓 Docente
+# Autor
 
-  **Prof. Dr. Daniel Roberto Cassar**
-  - **GitHub:** [https://github.com/drcassar](https://github.com/drcassar)
-  ---
-
+<table>
+  <td align="center">
+      <a href="https://github.com/cg-oc">
+        <img src="https://avatars.githubusercontent.com/u/166063037?v=4" width="100px;" alt="Foto do autor Carlos Gabriel"/><br>
+        <b>Carlos Gabriel</b>
+      </a>
+    </td>
+  <td></table>
 
   ## 🌟 Agradecimentos
 
