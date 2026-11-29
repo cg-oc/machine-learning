@@ -16,7 +16,11 @@ Tanto os modelos de encolhimento, como a regressão linear, demonstraram grande 
   <li> 📁 <b>Projeto</b>: contém os scripts, arquivos e dados utilizados no projeto.</li>
     <ul>
       <li> 📁 <b>figures</b>: contém as imagens de cabeçalho e de rodapé para o README e as demais utilizadas no notebook do projeto.</li>
-      <li> 📁 <b>hpc_files</b>: contém o script python (<code>.py</code>) e script shell (<code>.sh</code>) para a geração da curva de apredizado dos modelos em ambiente HPC.</li>
+      <li> 📁 <b>hpc_files</b>: contém scripts python (<code>.py</code>) shell (<code>.sh</code>) para trabalhos em ambiente HPC
+      <ul>
+      <li><code>job_decomp.sh</code> e <code>decomp.py</code>: Scripts para gerar curva de aprendizado dos modelos. </li>
+      <li><code>job_nested_cv.sh</code> e <code>nested_cv.py</code>: Scripts para realizar validação cruzada sobre modelos (aninhada para RidgeCV e LassoCV).</li>
+      </ul>
       <li> 📁 <b>data</b>: armazena todos os arquivos de dados e de aprendizado dos modelos, ambos em <code>.csv</code>, além  do arquivo <code>.pkl</code> de dados contendo o índice de refração de materiais</li>
       <li> 📁 <b>CEC</b>: contém figura <code>.png</code> do pôster elaborado para apresentação no CEC 2026, além de <code>.md</code> listando as referências.</li>      
       <li> 📄 <b>regularization_L1_L2.ipynb</b>: notebook Jupyter principal contendo toda a metodologia, análise e discussão dos resultados do projeto.</li>
