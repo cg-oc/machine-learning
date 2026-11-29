@@ -6,9 +6,7 @@
 
 Este repositório é o primeiro de dois projetos desenvolvidos para a disciplina de Aprendizado de Máquina, no segundo semestre do Bacharelado em Ciência e Tencologia na Ilum Escola de Ciência. 
 
-Conforme o objetivo da entrega, buscou-se construir didaticamente a lógica e os conceitos necessários para os modelos regressivos de aprendizado de máquina com regularização Ridge e LASSO, partindo da regressão linear.
-
-Como demonstração prática, foram aplicados estes modelos para a predição do índice de refração de vidros óxidos, os quais foram induzidos a partir de dados composicionais com 42 mil exemplos. 
+Conforme o objetivo da entrega, buscou-se construir didaticamente a lógica e os conceitos necessários para os modelos regressivos de aprendizado de máquina com regularização Ridge e LASSO, partindo da regressão linear. Como demonstração prática, foram aplicados estes modelos para a predição do índice de refração de vidros óxidos, os quais foram induzidos a partir de dados composicionais com 42 mil exemplos. 
 
 Tanto os modelos de encolhimento, como a regressão linear, demonstraram grande precisão na predição, atingindo um RMSE de 0.056 (u.a), o equivalente a 30% do desvio padrão da variável alvo dos dados de teste (com validação cruzada). Contudo, os primeiros apresentaram maior robustez ao convergir ao platô de estabilidade do desempenho com um número muito menor de exemplos de treino quando comparados à regressão linear.  
 
