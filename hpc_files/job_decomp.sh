@@ -5,8 +5,8 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=6G
 #SBATCH --time=15:00:00
-#SBATCH --job-name=bias_var
-#SBATCH --output=outputs/res_bias_var-%j.out
+#SBATCH --job-name=decomp
+#SBATCH --output=outputs/res_decomp-%j.out
 #SBATCH --error=errors/python_%j.err
 
 source ~/miniconda3/etc/profile.d/conda.sh
@@ -17,6 +17,6 @@ echo "Inicio: $(date)"
 echo "No: $(hostname)"
 echo "CPUs disponiveis: $N_CPUS"
 
-python -u bias_var.py > bias_var.out
+python -u decomp.py > decomp.out
 
 echo "Fim: $(date)"
